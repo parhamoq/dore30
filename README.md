@@ -1,2 +1,2 @@
 # dore30
-Database of my site.
+Database of doresi.ir.
